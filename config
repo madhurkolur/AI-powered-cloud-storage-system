@@ -1,0 +1,9 @@
+const cloudinary = require('cloudinary').v2;
+
+cloudinary.config({
+    cloud_name: dyvjliumn,
+    api_key: 841348153797632,
+    api_secret: qOgALagMnYJkMxGhglvkBlxchSo
+});
+
+module.exports = cloudinary;

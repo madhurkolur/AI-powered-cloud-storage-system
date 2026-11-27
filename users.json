@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1763570485604",
+    "name": "Anu",
+    "email": "anu@gmail.com",
+    "phone": "9876543210",
+    "passwordHash": "$2b$10$bhKjoK7e9nBNZON975sH0.napMRRAyVjIBlM3LAnW6UX./azFD3JG"
+  },
+  {
+    "id": "1763572491809",
+    "name": "Anushree H S",
+    "email": "anuhs1880@gmail.com",
+    "phone": "6360680551",
+    "passwordHash": "$2b$10$fi69bfHSo.RU3wSiWh74m.AcybWj1TvAZq7BB5kSHe/9HLNppfIMi"
+  }
+]
